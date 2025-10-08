@@ -1,0 +1,280 @@
+/* ==== GENERAL STYLES ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  z-index: 1000;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: crimson;
+}
+
+/* ==== SECTIONS ==== */
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+/* ==== HOME SECTION ==== */
+.home-section {
+  background: url('zimage/background1.jpg') no-repeat center center/cover;
+}
+
+.home-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.cover-img {
+  width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.16);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.home-text h1 {
+  font-size: 3em;
+  color: white;
+}
+
+.home-text p {
+  margin: 30px 0;
+  font-size: 2.0em;
+  color: white;
+}
+
+.next-section {
+  background: crimson;
+  color: black;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.next-section:hover {
+  background: #ff4747;
+}
+
+/* ==== COMIC SECTION ==== */
+.comic-section {
+  background: url('zimage/background3.jpg') no-repeat center center/cover;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.comic-book {
+  position: relative;
+  width: 80%;
+  height: 70vh;
+  perspective: 1500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+}
+
+.comic-panel {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  transform-origin: left;
+  transition: transform 1s;
+}
+
+.comic-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.comic-panel.flip {
+  transform: rotateY(-180deg);
+}
+
+.comic-controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.nav-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-btn:hover {
+  transform: scale(1.1);
+  background: #ff5050;
+}
+
+/* ==== ABOUT SECTION ==== */
+.about-section {
+  background: url('zimage/background4.jpg') no-repeat center center/cover;
+  text-align: center;
+  padding: 100px;
+}
+
+.about-content {
+  max-width: 800px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.4);
+}
+
+.about-content h2 {
+  color: crimson;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+#about-team {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #111; /* or whatever matches your theme */
+  color: #fff;
+}
+
+#about-team h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+  letter-spacing: 1px;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.team-member {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.team-member img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.member-name {
+  font-weight: 600;
+  font-size: 1.1em;
+  color: #ffcc66;
+  margin: 5px 0 3px;
+}
+
+.member-class {
+  font-size: 0.95em;
+  color: #ccc;
+}
+#about-team {
+  text-align: center;
+  padding: 60px 20px;
+  color: #fff;
+  background-image: url('zimage/background4.jpg');
+  background-size: cover;         /* make the image fill the section */
+  background-position: center;    /* center the image */
+  background-repeat: no-repeat;   /* prevent tiling */
+  background-attachment: fixed;   /* optional: adds a parallax-like effect */
+}
+#about-team::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* darkness level */
+  z-index: 0;
+}
+
+#about-team * {
+  position: relative;
+  z-index: 1;
+}
+#about-team {
+  position: relative;
+}
